@@ -1,6 +1,6 @@
 cask "mediagg" do
-  version "0.4.7"
-  sha256 "388c068e1d87def8e1e6766cfd944b8ef40294d0c95284225517e6687934c2e0"
+  version "0.4.8"
+  sha256 "6d5d7069d6b66a3b7f5038146666630ab06b86e5fe08e710616a0cbf050f3bc6"
 
   url "https://github.com/m3ugoat/mediagg-releases/releases/download/mediagg-for-mac/Mediagg-#{version}.dmg"
   name "Mediagg"
